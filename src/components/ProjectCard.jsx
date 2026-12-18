@@ -1,10 +1,11 @@
 import React from 'react';
-import { Maximize2, Layers, Sparkles } from 'lucide-react';
+import { Maximize2, Layers, Film } from 'lucide-react';
 
 export default function ProjectCard({ project, onSelect }) {
   const images = project.images && project.images.length > 0 ? project.images : [project.image];
   const hasMultiple = images.length > 1;
   const hasThree = images.length > 2;
+  const isProcessGif = Boolean(project.hasProcessGif || (images[0] && images[0].endsWith('.gif')));
 
   return (
     <article 
@@ -27,7 +28,7 @@ export default function ProjectCard({ project, onSelect }) {
             src={images[2]} 
             alt="" 
             loading="lazy"
-            onError={(e) => { e.target.src = 'portfolio/hands_sketch.jpg'; }}
+            onError={(e) => { e.target.src = 'portfolio/chromatic_noir_4_final.jpg'; }}
           />
         </div>
       )}
@@ -39,7 +40,7 @@ export default function ProjectCard({ project, onSelect }) {
             src={images[1]} 
             alt="" 
             loading="lazy"
-            onError={(e) => { e.target.src = 'portfolio/hands_sketch.jpg'; }}
+            onError={(e) => { e.target.src = 'portfolio/chromatic_noir_4_final.jpg'; }}
           />
         </div>
       )}
@@ -51,14 +52,20 @@ export default function ProjectCard({ project, onSelect }) {
           <img 
             src={images[0]} 
             alt={project.title}
+            className={isProcessGif ? 'is-process-gif' : ''}
             loading="lazy"
             onError={(e) => {
-              e.target.src = 'portfolio/hands_sketch.jpg';
+              e.target.src = 'portfolio/chromatic_noir_4_final.jpg';
             }}
           />
           
-          {/* Stack Indicator Badge */}
-          {hasMultiple && (
+          {/* Stack / Process GIF Indicator Badge */}
+          {isProcessGif ? (
+            <span className="card-stack-badge">
+              <Film size={12} />
+              <span>Process GIF • {images.length - 1} Stages</span>
+            </span>
+          ) : hasMultiple && (
             <span className="card-stack-badge">
               <Layers size={12} />
               <span>{images.length} Stacked Studies</span>

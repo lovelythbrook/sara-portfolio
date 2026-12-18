@@ -1,101 +1,715 @@
 [
   {
-    "id": "proj-1",
-    "title": "Anatomy of Form & Perspective",
-    "category": "Sketches & Studies",
-    "discipline": "Observational Drawing & Structural Geometry",
-    "year": "2024",
-    "medium": "Charcoal & Graphite on 220gsm Ivory Cartridge Paper",
-    "dimensions": "A2 Spread (420 × 594 mm)",
-    "resolution": "4K High-Res Scan (3200 × 4267 px)",
-    "image": "portfolio/hands_sketch.jpg",
+    "id": "chromatic-noir",
+    "title": "Chromatic Noir — Smoke & Tension",
+    "category": "Digital Concept Art",
+    "discipline": "Character Illustration & Process Animation",
+    "year": "2026",
+    "medium": "Digital Illustration (Blue Sketch → Ink → Value → Color)",
+    "dimensions": "Digital Canvas (1800 × 2880 px)",
+    "resolution": "4-Stage Process GIF + High-Res",
+    "hasProcessGif": true,
+    "image": "portfolio/process_chromatic_noir.gif",
     "images": [
-      "portfolio/hands_sketch.jpg",
-      "portfolio/hands_skeletal.jpg",
-      "portfolio/hands_gesture.jpg"
+      "portfolio/process_chromatic_noir.gif",
+      "portfolio/chromatic_noir_4_final.jpg",
+      "portfolio/chromatic_noir_3_value.jpg",
+      "portfolio/chromatic_noir_2_lines.jpg",
+      "portfolio/chromatic_noir_1_sketch.jpg"
     ],
     "featured": true,
-    "concept": "An exploration into the biomechanical geometry of the human hand deconstructed into rectilinear volumes. In preparing for design entrance examinations, I aimed to study not just surface anatomy, but how organic skeletal structures can be interpreted as spatial architectural units interacting with a dynamic perspective grid.",
+    "concept": "A four-stage narrative character study tracking the transformation from loose blue-pencil construction through crisp ink linework and monochrome value blocking into saturated psychedelic color. Contrasts cool graphic planes against chromatic smoke and a stark silhouette gaze.",
     "processSteps": [
       {
-        "title": "Isometric Grid Construction",
-        "description": "Plotted a 3-point perspective matrix to map finger joints and phalanges onto Cartesian space."
+        "title": "Blue Underdrawing & Silhouette",
+        "description": "Blocked profile posture, facial planes, and swirling smoke composition in light cyan before committing to ink."
       },
       {
-        "title": "Skeletal vs. Muscular Volume",
-        "description": "Contrasted anatomical bone density with volumetric blocks to test grasp and tension."
+        "title": "Clean Linework & Value Blocking",
+        "description": "Established crisp ink contours and tested full grayscale chiaroscuro weights, refining hand proportions and contrast."
       },
       {
-        "title": "Cross-Hatching & Chiaroscuro",
-        "description": "Utilized vine charcoal and 6B graphite for deep tonal contrast indicating surface plane orientation."
+        "title": "Chromatic Color & Rim Contrast",
+        "description": "Introduced electric neon gradients in the smoke against stark black suit shapes to direct eye flow toward the character's gaze."
       }
     ],
-    "tags": ["Anatomy", "Perspective", "Charcoal", "Structural Drawing", "Foundation"]
+    "tags": ["Process GIF", "Character Art", "Color Theory", "Digital Illustration"]
   },
   {
-    "id": "proj-2",
-    "title": "Lumina — Tactile Light & Pulp Form",
-    "category": "Form & 3D",
-    "discipline": "Sculptural Lighting & Material Exploration",
-    "year": "2024",
-    "medium": "Hand-cast Recycled Paper Pulp, Formed Brass Wireframe, 2700K LED",
-    "dimensions": "48 × 36 × 52 cm",
-    "resolution": "High-Res Studio Capture (4000 × 3000 px)",
-    "image": "portfolio/form_sculpture.jpg",
+    "id": "batman-double-spread",
+    "title": "Chaos in Graphite — Double-Page Spread",
+    "category": "Graphite & Sketchbooks",
+    "discipline": "Sequential Composition & Traditional Rendering",
+    "year": "2026",
+    "medium": "2B–8B Graphite on A4 Sketchbook Spread",
+    "dimensions": "420 × 297 mm (Open Spread)",
+    "resolution": "5-Stage Process GIF + High-Res",
+    "hasProcessGif": true,
+    "image": "portfolio/process_batman_spread.gif",
     "images": [
-      "portfolio/form_sculpture.jpg",
-      "portfolio/lumina_macro.jpg",
-      "portfolio/lumina_armature.jpg"
+      "portfolio/process_batman_spread.gif",
+      "portfolio/batman_spread_final.jpg",
+      "portfolio/batman_spread_left_detail.jpg",
+      "portfolio/batman_spread_right_full.jpg",
+      "portfolio/batman_spread_right_detail.jpg",
+      "portfolio/batman_spread_wip_desk.jpg",
+      "portfolio/batman_spread_wip_open.jpg",
+      "portfolio/batman_spread_wip_left.jpg",
+      "portfolio/batman_spread_wip_right_sketch.jpg",
+      "portfolio/batman_spread_wip_early.jpg"
     ],
     "featured": true,
-    "concept": "Lumina investigates the interplay of raw tactile materiality and ambient diffuse illumination. Crafted by layering hand-pulped unbleached cotton rag over a bent brass tension armature, the undulating organic surfaces filter light unevenly, celebrating biological asymmetry and warmth in contemporary living spaces.",
+    "concept": "An ambitious multi-session double-page sketchbook spread uniting four overlapping figures with continuous diagonal chains across the gutter. Documented from initial loose pencil construction lines through staged left-to-right tonal rendering.",
     "processSteps": [
       {
-        "title": "Wireframe Armature Bending",
-        "description": "Formed continuous 3mm brass rod to create a self-supporting organic tensile skeleton."
+        "title": "Cross-Gutter Structural Layout",
+        "description": "Mapped four dynamic poses across both pages using light construction lines and diagonal chains to unify the spread."
       },
       {
-        "title": "Pulp Formulation & Slurry Layering",
-        "description": "Blended recycled cotton rag and abaca fiber to achieve variable translucency and fibrous texture."
+        "title": "Left-Page Tonal Density",
+        "description": "Built deep leather straps, metallic buckles, and facial expressions using layered 4B–8B graphite hatching."
       },
       {
-        "title": "Luminance & Diffusion Testing",
-        "description": "Tested diffusion angles with soft 2700K illumination to avoid harsh glare and evoke calmness."
+        "title": "Right-Page Balance & Finish",
+        "description": "Graduated background chains into foreground spiked silhouette and crisp hand anatomy to anchor the right margin."
       }
     ],
-    "tags": ["3D Form", "Paper Pulp", "Sustainable Design", "Lighting", "Material Study"]
+    "tags": ["Process GIF", "Graphite", "Sketchbook Spread", "Composition"]
   },
   {
-    "id": "proj-3",
-    "title": "Semilla — Biomimetic Hydration Vessel",
-    "category": "Product & Concept",
-    "discipline": "Industrial Design & Ergonomics",
-    "year": "2024",
-    "medium": "Slip-cast Matte Ceramic, Natural Cork Stopper, Charcoal Filter",
-    "dimensions": "750 ml Capacity (26 × 10.5 cm)",
-    "resolution": "High-Res Presentation Board (4000 × 3000 px)",
-    "image": "portfolio/biomimicry_vessel.jpg",
+    "id": "vigilante-motion",
+    "title": "Crescent Vigilante — Dynamic Foreshortening",
+    "category": "Digital Concept Art",
+    "discipline": "Kinetic Figure Design & Chiaroscuro",
+    "year": "2026",
+    "medium": "Digital Ink & Monochrome Value Rendering",
+    "dimensions": "Digital Canvas (1200 × 1600 px)",
+    "resolution": "4-Stage Process GIF + High-Res",
+    "hasProcessGif": true,
+    "image": "portfolio/process_vigilante.gif",
     "images": [
-      "portfolio/biomimicry_vessel.jpg",
-      "portfolio/semilla_foam.jpg",
-      "portfolio/semilla_sketch.jpg"
+      "portfolio/process_vigilante.gif",
+      "portfolio/vigilante_4_final.jpg",
+      "portfolio/vigilante_3_ink.jpg",
+      "portfolio/vigilante_2_hatching.jpg",
+      "portfolio/vigilante_1_sketch.jpg"
     ],
     "featured": true,
-    "concept": "Inspired by the longitudinal grooves of protective seed pods, Semilla redesigns table water storage. The undulating fluted profile is not merely decorative; it provides an intuitive tactile grip that accommodates varying hand sizes without requiring a conventional handle, while the thermal properties of raw ceramic keep water cool.",
+    "concept": "Full-figure kinetic study tracking the progression from sweeping gesture arcs to dense anatomical cross-hatching and dramatic obsidian lighting. Designed to convey weight, momentum, and billowing fabric volume in a single compressed C-curve silhouette.",
     "processSteps": [
       {
-        "title": "Seed Pod Morphological Analysis",
-        "description": "Analyzed ribbed seed husks to identify natural ridges that resist rotational slip in the hand."
+        "title": "Gesture Arc & Foreshortened Pose",
+        "description": "Sketched sweeping C-curve spine, cape wrap, and weapon arc to lock dynamic momentum first."
       },
       {
-        "title": "Ergonomic Hand-Grip Form Studies",
-        "description": "Iterated through 6 blue foam lathe models to locate thumb placement and balance center."
+        "title": "Anatomical & Cloth Hatching",
+        "description": "Layered directional contour lines over wrapped bandages, armor plates, and billowing cape folds."
       },
       {
-        "title": "Ceramic Slip-Casting & Cork Integration",
-        "description": "Cast with unglazed exterior slip for a velvet touch, paired with a sustainably harvested cork seal."
+        "title": "Obsidian Ground Inversion",
+        "description": "Submerged the negative space into pitch black with subtle rim highlights so the crescent weapon and hood pop."
       }
     ],
-    "tags": ["Biomimicry", "Ceramics", "Product Design", "Ergonomics", "Sustainable"]
+    "tags": ["Process GIF", "Foreshortening", "Linework", "Concept Art"]
+  },
+  {
+    "id": "ghost-duality",
+    "title": "Tactical Chiaroscuro — Graphite & Crimson",
+    "category": "Graphite & Sketchbooks",
+    "discipline": "Mixed-Media Portraiture & Value Study",
+    "year": "2026",
+    "medium": "Graphite Pencil & Crimson Acrylic/Marker Ground",
+    "dimensions": "A4 Sketchbook Sheet",
+    "resolution": "4-Stage Process GIF + High-Res",
+    "hasProcessGif": true,
+    "image": "portfolio/process_ghost_duality.gif",
+    "images": [
+      "portfolio/process_ghost_duality.gif",
+      "portfolio/ghost_duality_final.jpg",
+      "portfolio/ghost_duality_graphite.jpg",
+      "portfolio/ghost_duality_detail.jpg",
+      "portfolio/ghost_duality_wip_red.jpg",
+      "portfolio/ghost_duality_wip_1.jpg"
+    ],
+    "featured": true,
+    "concept": "Dual tactical character study investigating skull-mask form, helmet optics, and fabric shading in soft graphite, later activated by introducing an assertive flat crimson ground to heighten figure-ground separation.",
+    "processSteps": [
+      {
+        "title": "Dual Portrait Proportions",
+        "description": "Rendered the left figure in full tonal range while blocking out the secondary hooded silhouette in line."
+      },
+      {
+        "title": "Full Graphite Value Pass",
+        "description": "Unified facial bone structure, headset contours, and balaclava textures across both figures on white paper."
+      },
+      {
+        "title": "Crimson Ground Activation",
+        "description": "Painted a vivid flat scarlet backdrop to contrast cool neutral graphite grays and lock silhouette readability."
+      }
+    ],
+    "tags": ["Process GIF", "Mixed Media", "Portraiture", "Graphite"]
+  },
+  {
+    "id": "spawn-sequential",
+    "title": "Sequential Storytelling — Three-Panel Beat",
+    "category": "Digital Concept Art",
+    "discipline": "Sequential Art & Visual Pacing",
+    "year": "2026",
+    "medium": "Digital Pencils, Heavy Inks & Color",
+    "dimensions": "Vertical Strip (900 × 1600 px)",
+    "resolution": "3-Stage Process GIF + High-Res",
+    "hasProcessGif": true,
+    "image": "portfolio/process_spawn_panels.gif",
+    "images": [
+      "portfolio/process_spawn_panels.gif",
+      "portfolio/spawn_panels_3_color.jpg",
+      "portfolio/spawn_panels_2_ink.jpg",
+      "portfolio/spawn_panels_1_sketch.jpg"
+    ],
+    "featured": true,
+    "concept": "A three-panel comic page sequence demonstrating visual pacing, foreshortened hand-to-camera perspective, and value hierarchy—progressing from raw pencil roughs to heavy spot-blacks and crimson/necroplasm accent lighting.",
+    "processSteps": [
+      {
+        "title": "Thumbnail & Camera Angles",
+        "description": "Drafted three escalating perspective beats moving from medium shot to extreme foreshortened reach."
+      },
+      {
+        "title": "Spot Blacks & Cape Rhythm",
+        "description": "Inked deep shadow shapes and chain textures to guide the reader's eye cleanly down the vertical gutter."
+      },
+      {
+        "title": "Limited Palette Color Key",
+        "description": "Applied crimson drapery and glowing emerald energy accents to separate foreground action from background smoke."
+      }
+    ],
+    "tags": ["Process GIF", "Sequential Art", "Comic Layout", "Storytelling"]
+  },
+  {
+    "id": "cinema-lighting",
+    "title": "Cinematic Stillness — Golden Hour Frame",
+    "category": "Digital Concept Art",
+    "discipline": "Cinema Lighting & Painterly Study",
+    "year": "2026",
+    "medium": "Digital Painterly Study",
+    "dimensions": "1600 × 1200 px",
+    "resolution": "2-Stage Process GIF + High-Res",
+    "hasProcessGif": true,
+    "image": "portfolio/process_cinema_study.gif",
+    "images": [
+      "portfolio/process_cinema_study.gif",
+      "portfolio/cinema_study_final.jpg",
+      "portfolio/cinema_study_detail.jpg",
+      "portfolio/cinema_study_wip.jpg"
+    ],
+    "featured": false,
+    "concept": "Cinema-inspired color and lighting study focusing on warm amber key light, atmospheric depth between foreground and background tension, and expressive brushwork across facial planes.",
+    "processSteps": [
+      {
+        "title": "Reference Color Block-In",
+        "description": "Established warm ochre shadow planes and layered underpainting directly against film-still lighting cues."
+      },
+      {
+        "title": "Facial Planes & Rim Light",
+        "description": "Refined expressive eye catchlights, skin subsurface warmth, and soft edge falloff on the background figure."
+      }
+    ],
+    "tags": ["Process GIF", "Cinema Study", "Lighting", "Digital Painting"]
+  },
+  {
+    "id": "bloodborne-hunters",
+    "title": "Gothic Silhouettes — Hunter & Crow",
+    "category": "Ink & Dark Fantasy",
+    "discipline": "World-Building & Intricate Pen Illustration",
+    "year": "2025",
+    "medium": "Technical Fineliner & Ink Wash",
+    "dimensions": "1268 × 1600 px",
+    "resolution": "High-Res Scan",
+    "image": "portfolio/bloodborne_hunters_ink.jpg",
+    "images": [
+      "portfolio/bloodborne_hunters_ink.jpg"
+    ],
+    "featured": true,
+    "concept": "Dense gothic costume and character study balancing heavy layered cloak silhouettes against delicate ornamental filigree linework in the negative space.",
+    "processSteps": [
+      {
+        "title": "Dual Silhouette Balance",
+        "description": "Paired a sharp tricorn-hat profile with a feathered beak mask to contrast angular vs. organic forms."
+      },
+      {
+        "title": "Micro-Texture & Filigree",
+        "description": "Rendered weathered leather straps, feathers, and ironwork using varied pen weights and stippled highlights."
+      }
+    ],
+    "tags": ["Ink Illustration", "Costume Design", "Dark Fantasy", "Linework"]
+  },
+  {
+    "id": "self-portrait-zine",
+    "title": "Rocking Vibe — Editorial Zine Self-Portrait",
+    "category": "Digital Concept Art",
+    "discipline": "Graphic Layout, Typography & Self-Identity",
+    "year": "2026",
+    "medium": "Mixed Digital Collage, Halftone & Display Typography",
+    "dimensions": "1440 × 1080 px",
+    "resolution": "Editorial Spread",
+    "image": "portfolio/self_portrait_zine.jpg",
+    "images": [
+      "portfolio/self_portrait_zine.jpg"
+    ],
+    "featured": false,
+    "concept": "Self-portrait reimagined as an independent music magazine cover—blending photography, halftone star overlays, bold serif/stencil hierarchy, and punk-zine visual storytelling.",
+    "processSteps": [
+      {
+        "title": "Editorial Masthead & Grid",
+        "description": "Composed masthead typography, cover lines, and barcode placement to mimic classic print music periodicals."
+      },
+      {
+        "title": "Halftone & Duotone Treatment",
+        "description": "Integrated mint-green halftone star motif over high-contrast portrait lighting to express personal creative identity."
+      }
+    ],
+    "tags": ["Graphic Design", "Typography", "Zine", "Self-Portrait"]
+  },
+  {
+    "id": "tarnished-ember",
+    "title": "Tarnished Ember — Luminous Chiaroscuro",
+    "category": "Digital Concept Art",
+    "discipline": "Game Art & Subsurface Lighting Study",
+    "year": "2025",
+    "medium": "Digital Painting",
+    "dimensions": "960 × 1280 px",
+    "resolution": "High-Res Digital",
+    "image": "portfolio/radagon_ember_full.jpg",
+    "images": [
+      "portfolio/radagon_ember_full.jpg",
+      "portfolio/radagon_ember_close.jpg"
+    ],
+    "featured": false,
+    "concept": "Video-game inspired lighting exploration examining internal molten gold illumination radiating through fractured stone-like anatomy against deep shadow.",
+    "processSteps": [
+      {
+        "title": "Anatomical Fracture Mapping",
+        "description": "Painted cool slate torso planes to establish rigid sculptural volume before introducing light sources."
+      },
+      {
+        "title": "Ember Core Illumination",
+        "description": "Layered warm golden-orange bloom and rune sigils to study how light wraps around broken surface edges."
+      }
+    ],
+    "tags": ["Lighting Study", "Game Art", "Chiaroscuro", "Digital Painting"]
+  },
+  {
+    "id": "crimson-knights",
+    "title": "Crimson Knights — High-Contrast Duo",
+    "category": "Digital Concept Art",
+    "discipline": "Graphic Novel Illustration",
+    "year": "2025",
+    "medium": "Digital Ink Hatching on Flat Scarlet Ground",
+    "dimensions": "1200 × 1600 px",
+    "resolution": "4-Panel Study",
+    "image": "portfolio/crimson_knights_full.jpg",
+    "images": [
+      "portfolio/crimson_knights_full.jpg",
+      "portfolio/crimson_knights_duo.jpg",
+      "portfolio/crimson_knights_batman.jpg",
+      "portfolio/crimson_knights_robin.jpg"
+    ],
+    "featured": false,
+    "concept": "Graphic novel character composition pairing expressive scratchy ink hatching against a flat, uncompromising scarlet background to heighten dramatic contrast and silhouette readability.",
+    "processSteps": [
+      {
+        "title": "Three-Figure Composition",
+        "description": "Arranged overlapping cowl silhouettes and foreground jacket posture into a tight triangular frame."
+      },
+      {
+        "title": "Hatching & White Highlights",
+        "description": "Used stark white rim strokes against deep black armor folds over a single-hue crimson backdrop."
+      }
+    ],
+    "tags": ["Comic Art", "High Contrast", "Ink Hatching", "Character Duo"]
+  },
+  {
+    "id": "hand-construction",
+    "title": "Structural Hands — Box & Cylinder Form",
+    "category": "Anatomy & Foundations",
+    "discipline": "Observational Anatomy & 3D Construction",
+    "year": "2025",
+    "medium": "Red Colored Pencil on Sketch Paper",
+    "dimensions": "800 × 1058 px",
+    "resolution": "Foundational Study",
+    "image": "portfolio/hand_construction_studies.jpg",
+    "images": [
+      "portfolio/hand_construction_studies.jpg"
+    ],
+    "featured": false,
+    "concept": "Foundational biomechanical study deconstructing fingers, knuckles, and palm wedges into interlocking geometric boxes and cylinders across multiple foreshortened angles.",
+    "processSteps": [
+      {
+        "title": "Palm Wedge Simplification",
+        "description": "Reduced the metacarpal mass into beveled rectangular prisms to establish perspective orientation."
+      },
+      {
+        "title": "Phalangeal Articulation",
+        "description": "Constructed jointed cylinders along curved tendon arcs to verify natural grasp, fist, and open-palm tension."
+      }
+    ],
+    "tags": ["Anatomy", "3D Construction", "Hands", "Foundations"]
+  },
+  {
+    "id": "planar-head-studies",
+    "title": "Planar Head Construction & Facial Value",
+    "category": "Anatomy & Foundations",
+    "discipline": "Structural Portraiture & Observation",
+    "year": "2025",
+    "medium": "Graphite Pencil on Sketchbook Pages",
+    "dimensions": "Multi-Study Spread",
+    "resolution": "2-Sheet Study",
+    "image": "portfolio/planar_head_studies.jpg",
+    "images": [
+      "portfolio/planar_head_studies.jpg",
+      "portfolio/portrait_hand_sketchbook.jpg"
+    ],
+    "featured": false,
+    "concept": "Observational studies breaking the human skull and facial features into sculptural planes (Loomis-inspired construction) paired with expressive sketchbook portrait and hand value sketches.",
+    "processSteps": [
+      {
+        "title": "Cranial Sphere & Brow Plane",
+        "description": "Blocked head tilt using cranial axes, flattened side planes, and brow-to-jaw proportions."
+      },
+      {
+        "title": "Shadow Shape Grouping",
+        "description": "Simplified orbital sockets, nasal bridge, and cheek hollows into clear light-and-shadow planes."
+      }
+    ],
+    "tags": ["Portraiture", "Head Construction", "Observation", "Graphite"]
+  },
+  {
+    "id": "tactical-respirators",
+    "title": "Tactical Respirators — Industrial Concept Sheet",
+    "category": "Anatomy & Foundations",
+    "discipline": "Prop & Wearable Concept Exploration",
+    "year": "2025",
+    "medium": "Graphite, Ink & Toned Post-it Overlay",
+    "dimensions": "A4 Open Sketchbook Spread",
+    "resolution": "Concept Iteration Sheet",
+    "image": "portfolio/tactical_respirator_concepts.jpg",
+    "images": [
+      "portfolio/tactical_respirator_concepts.jpg"
+    ],
+    "featured": false,
+    "concept": "Iterative prop and wearable design sheet exploring eight distinct gas mask and respirator silhouettes, filter canister proportions, visor geometry, and character integration.",
+    "processSteps": [
+      {
+        "title": "Form Iteration Matrix",
+        "description": "Generated 8 varied respirator geometries testing dual-canister, snout, and panoramic-visor configurations."
+      },
+      {
+        "title": "Character Fit & Overlay Study",
+        "description": "Applied the strongest mask profiles onto full-head tactical bust drawings and a crimson toned overlay sketch."
+      }
+    ],
+    "tags": ["Concept Design", "Iteration", "Industrial Form", "Sketchbook"]
+  },
+  {
+    "id": "drapery-lantern",
+    "title": "Drapery & Lantern — Observational Still Life",
+    "category": "Ink & Dark Fantasy",
+    "discipline": "Traditional Observational Drawing",
+    "year": "2025",
+    "medium": "Micron Fineliner Cross-Hatching on Cartridge Paper",
+    "dimensions": "A4 Sheet",
+    "resolution": "Observational Study",
+    "image": "portfolio/drapery_lantern_ink.jpg",
+    "images": [
+      "portfolio/drapery_lantern_ink.jpg"
+    ],
+    "featured": false,
+    "concept": "Traditional still-life study contrasting soft, gravity-driven cloth folds against the rigid cylindrical geometry and metallic reflections of a hanging storm lantern.",
+    "processSteps": [
+      {
+        "title": "Tension Line & Fold Mapping",
+        "description": "Anchored hanging fabric folds from a single taut wire to study gravity, compression, and drape overlap."
+      },
+      {
+        "title": "Cross-Hatched Value Gradation",
+        "description": "Used fine pen nib sizes to separate matte cotton texture from the specular glass and metal of the lantern."
+      }
+    ],
+    "tags": ["Still Life", "Fineliner", "Drapery", "Observation"]
+  },
+  {
+    "id": "penitent-one",
+    "title": "The Penitent One — Fineliner & Blackletter",
+    "category": "Ink & Dark Fantasy",
+    "discipline": "Illustration & Display Lettering",
+    "year": "2025",
+    "medium": "Fineliner Ink on Paper",
+    "dimensions": "1200 × 1600 px",
+    "resolution": "High-Res Ink",
+    "image": "portfolio/penitent_one_ink.jpg",
+    "images": [
+      "portfolio/penitent_one_ink.jpg"
+    ],
+    "featured": false,
+    "concept": "Dark-fantasy character and custom blackletter typography integration, using directional pen hatching to sculpt barbed metal, conical helm texture, and heavy ceremonial drapery.",
+    "processSteps": [
+      {
+        "title": "Vertical Spine & Sword Axis",
+        "description": "Aligned the ornate blade and conical helm as a strong vertical pillar balanced by rising smoke motifs."
+      },
+      {
+        "title": "Integrated Blackletter Border",
+        "description": "Hand-lettered vertical gothic typography along the left margin to frame the illustration like a woodcut plate."
+      }
+    ],
+    "tags": ["Fineliner", "Typography", "Dark Fantasy", "Woodcut Style"]
+  },
+  {
+    "id": "obsidian-knight",
+    "title": "Obsidian Armor — Surface Texture Study",
+    "category": "Ink & Dark Fantasy",
+    "discipline": "Materiality & Micro-Hatching",
+    "year": "2025",
+    "medium": "Dense Black Ink on Toned Paper",
+    "dimensions": "1000 × 1250 px",
+    "resolution": "Detail Study",
+    "image": "portfolio/obsidian_knight_ink.jpg",
+    "images": [
+      "portfolio/obsidian_knight_ink.jpg"
+    ],
+    "featured": false,
+    "concept": "Materiality study focused on rendering scarred, engraved plate armor purely through micro-line density, cross-contour wrapping, and razor-thin negative highlights.",
+    "processSteps": [
+      {
+        "title": "Armor Silhouette Massing",
+        "description": "Blocked broad pauldrons, jagged helm vents, and greatsword diagonal before detailing."
+      },
+      {
+        "title": "Engraved Plate Hatching",
+        "description": "Built concentric organic line patterns across the breastplate and gauntlets to convey hammered iron."
+      }
+    ],
+    "tags": ["Armor Study", "Ink", "Texture", "Hatching"]
+  },
+  {
+    "id": "winged-ascension",
+    "title": "Winged Ascension — Line Economy & Flow",
+    "category": "Ink & Dark Fantasy",
+    "discipline": "Figure Flow & Negative Space",
+    "year": "2025",
+    "medium": "Fineliner & Graphite on Paper",
+    "dimensions": "1200 × 1600 px",
+    "resolution": "High-Res Scan",
+    "image": "portfolio/winged_ascension_ink.jpg",
+    "images": [
+      "portfolio/winged_ascension_ink.jpg"
+    ],
+    "featured": false,
+    "concept": "Back-view figure composition studying feather layering, ribbon motion, and upward vertical rhythm framed by clean negative space and subtle moth motifs.",
+    "processSteps": [
+      {
+        "title": "Upward Vertical Rhythm",
+        "description": "Anchored bound wrists at the apex to pull the viewer's gaze up through trailing cloth and wing spans."
+      },
+      {
+        "title": "Feather & Cloth Differentiation",
+        "description": "Contrasted crisp contour outlines on fluttering ribbons with layered plumage shading below."
+      }
+    ],
+    "tags": ["Line Art", "Composition", "Figure Study", "Motion"]
+  },
+  {
+    "id": "gabriel-armor",
+    "title": "Fallen Archangel — Tonal Armor Study",
+    "category": "Graphite & Sketchbooks",
+    "discipline": "Full-Figure Graphite Rendering",
+    "year": "2025",
+    "medium": "Graphite Pencil on Paper",
+    "dimensions": "900 × 1600 px",
+    "resolution": "Full-Body Study",
+    "image": "portfolio/gabriel_armor_graphite.jpg",
+    "images": [
+      "portfolio/gabriel_armor_graphite.jpg"
+    ],
+    "featured": false,
+    "concept": "Full-body armor and drapery study emphasizing metallic sheen, crisp geometric pauldrons, and controlled mid-tone graphite gradation.",
+    "processSteps": [
+      {
+        "title": "Symmetrical Armor Proportions",
+        "description": "Drafted upright heroic stance with winged collar and flowing tabard to balance weight."
+      },
+      {
+        "title": "Specular Metal Grading",
+        "description": "Smoothly blended mid-tones while leaving bright paper highlights along armor bevels."
+      }
+    ],
+    "tags": ["Graphite", "Character Design", "Armor", "Value Study"]
+  },
+  {
+    "id": "frontier-gouache",
+    "title": "Frontier Sunset — Sketchbook Gouache Study",
+    "category": "Graphite & Sketchbooks",
+    "discipline": "Traditional Color & Silhouette",
+    "year": "2025",
+    "medium": "Opaque Gouache & Poster Color in Spiral Sketchbook",
+    "dimensions": "A5 Spiral Sketchbook",
+    "resolution": "Traditional Color Study",
+    "image": "portfolio/frontier_gouache_study.jpg",
+    "images": [
+      "portfolio/frontier_gouache_study.jpg"
+    ],
+    "featured": false,
+    "concept": "Color-blocking and warm/cool atmospheric silhouette study painted physically in a spiral sketchbook—contrasting fiery orange sunset plumes against deep indigo shadows and magenta sky.",
+    "processSteps": [
+      {
+        "title": "Posterized Color Zones",
+        "description": "Separated sky, figure silhouette, and dust plume into bold flat color fields for maximum graphic impact."
+      },
+      {
+        "title": "Warm-Cool Silhouette Contrast",
+        "description": "Layered opaque yellow-orange highlights behind a dark rider silhouette to create immediate scale."
+      }
+    ],
+    "tags": ["Gouache", "Color Study", "Traditional Paint", "Silhouette"]
+  },
+  {
+    "id": "surreal-psyche",
+    "title": "Chromatic Distortion — Surreal & Thermal Studies",
+    "category": "Digital Concept Art",
+    "discipline": "Experimental Color & Horror Aesthetics",
+    "year": "2026",
+    "medium": "Experimental Digital Painting",
+    "dimensions": "4-Piece Experimental Series",
+    "resolution": "High-Res Series",
+    "image": "portfolio/surreal_mirror_horror.jpg",
+    "images": [
+      "portfolio/surreal_mirror_horror.jpg",
+      "portfolio/thermal_portrait.jpg",
+      "portfolio/punk_demon_skull.jpg",
+      "portfolio/cobalt_manga_panel.jpg"
+    ],
+    "featured": false,
+    "concept": "A four-piece experimental color series pushing beyond realistic palettes—spanning glowing neon-green mirror horror, thermal spectrum portraiture, cobalt/scarlet punk skull poster art, and expressive manga SFX.",
+    "processSteps": [
+      {
+        "title": "Non-Naturalistic Color Keys",
+        "description": "Replaced conventional skin and room tones with infrared thermal maps, radioactive greens, and duotone cobalt."
+      },
+      {
+        "title": "Fragmented Framing",
+        "description": "Used inset mirror reflections, graphic SFX lettering, and stark red voids to evoke psychological tension."
+      }
+    ],
+    "tags": ["Experimental Color", "Surrealism", "Poster Art", "Digital"]
+  },
+  {
+    "id": "cathedral-seraph",
+    "title": "Cathedral Ascent — Radiant Seraph",
+    "category": "Digital Concept Art",
+    "discipline": "Color Harmony & Architectural Mood",
+    "year": "2025",
+    "medium": "Digital Color Illustration",
+    "dimensions": "1083 × 1600 px",
+    "resolution": "High-Res Digital",
+    "image": "portfolio/cathedral_seraph.jpg",
+    "images": [
+      "portfolio/cathedral_seraph.jpg"
+    ],
+    "featured": false,
+    "concept": "Complementary color harmony study juxtaposing radiant solar golds and fiery oranges against deep midnight-blue gothic cathedral arches.",
+    "processSteps": [
+      {
+        "title": "Architectural Backdrop",
+        "description": "Established towering pointed arches in cool cobalt shadow to evoke monumental interior scale."
+      },
+      {
+        "title": "Complementary Glow",
+        "description": "Painted luminous gold drapery and a raised star beacon as the sole warm focal point."
+      }
+    ],
+    "tags": ["Complementary Color", "Atmosphere", "Illustration", "Lighting"]
+  },
+  {
+    "id": "tactical-resonance",
+    "title": "Tactical Resonance — Monochrome Duo",
+    "category": "Digital Concept Art",
+    "discipline": "Tonal Wash & Character Expression",
+    "year": "2025",
+    "medium": "Digital Ink & Sage Wash",
+    "dimensions": "960 × 1280 px",
+    "resolution": "3-View Character Sheet",
+    "image": "portfolio/monochrome_duo_full.jpg",
+    "images": [
+      "portfolio/monochrome_duo_full.jpg",
+      "portfolio/monochrome_duo_top.jpg",
+      "portfolio/monochrome_duo_bottom.jpg"
+    ],
+    "featured": false,
+    "concept": "Dual-portrait monochrome wash study exploring muted sage-green atmospheric mood, weathered tactical gear silhouettes, and subtle differences in character expression.",
+    "processSteps": [
+      {
+        "title": "Dual Crop & Framing",
+        "description": "Positioned mirrored character busts at offset vertical heights to create quiet conversational tension."
+      },
+      {
+        "title": "Monochrome Wash & Line",
+        "description": "Combined loose ink cross-hatching with soft sage washes and pixelated background texture."
+      }
+    ],
+    "tags": ["Monochrome", "Character Study", "Digital Wash", "Expression"]
+  },
+  {
+    "id": "equine-locomotion",
+    "title": "Equine Locomotion — Gesture & Gait Sheet",
+    "category": "Anatomy & Foundations",
+    "discipline": "Animal Anatomy & Direct-to-Ink Observation",
+    "year": "2025",
+    "medium": "Blue Ballpoint Pen on Spiral Sketchpad",
+    "dimensions": "A5 Spiral Pad",
+    "resolution": "Gesture Sheet",
+    "image": "portfolio/equine_locomotion_studies.jpg",
+    "images": [
+      "portfolio/equine_locomotion_studies.jpg"
+    ],
+    "featured": false,
+    "concept": "Rapid observational gesture studies capturing equine anatomy, leg articulation, and galloping weight transfer using a single-weight ballpoint pen without erasing.",
+    "processSteps": [
+      {
+        "title": "Direct-to-Pen Line Confidence",
+        "description": "Practiced committing directly in ballpoint pen to build observational decisiveness and proportion memory."
+      },
+      {
+        "title": "Gait & Weight Shift",
+        "description": "Compared resting stance, trot, and full gallop sequences across nine consecutive pose thumbnails."
+      }
+    ],
+    "tags": ["Gesture Drawing", "Animal Anatomy", "Ballpoint Pen", "Motion"]
+  },
+  {
+    "id": "expressive-anatomy",
+    "title": "Dynamic Pose & Expressive Anatomy",
+    "category": "Anatomy & Foundations",
+    "discipline": "Figure Interaction & Emotion",
+    "year": "2025",
+    "medium": "Graphite Sketchbook Studies",
+    "dimensions": "2-Page Sketchbook Study",
+    "resolution": "Sketchbook Studies",
+    "image": "portfolio/expressive_anatomy_page.jpg",
+    "images": [
+      "portfolio/expressive_anatomy_page.jpg",
+      "portfolio/dynamic_pose_pencil.jpg"
+    ],
+    "featured": false,
+    "concept": "Sketchbook explorations of exaggerated torso musculature, two-figure interaction poses, and heightened facial emotion on toned and cartridge pages.",
+    "processSteps": [
+      {
+        "title": "Two-Figure Weight & Overlap",
+        "description": "Studied interlocking arms, hair flow, and opposing shoulder angles in dual-character composition."
+      },
+      {
+        "title": "Muscular & Facial Tension",
+        "description": "Exaggerated ribcage planes and screaming facial distortions to push expressive range."
+      }
+    ],
+    "tags": ["Figure Drawing", "Anatomy", "Expression", "Sketchbook"]
   }
 ]

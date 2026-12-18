@@ -26,7 +26,7 @@ export default function StudioModal({ isOpen, onClose, projects, onProjectAdded,
   const [fileSizeBytes, setFileSizeBytes] = useState(0);
 
   const [title, setTitle] = useState('');
-  const [category, setCategory] = useState('Sketches & Studies');
+  const [category, setCategory] = useState('Digital Concept Art');
   const [discipline, setDiscipline] = useState('');
   const [medium, setMedium] = useState('');
   const [dimensions, setDimensions] = useState('');
@@ -454,11 +454,10 @@ export default function StudioModal({ isOpen, onClose, projects, onProjectAdded,
                       onChange={(e) => setCategory(e.target.value)}
                       className="form-select"
                     >
-                      <option value="Sketches & Studies">Sketches & Studies</option>
-                      <option value="Form & 3D">Form & 3D</option>
-                      <option value="Product & Concept">Product & Concept</option>
-                      <option value="Visual Communication">Visual Communication</option>
-                      <option value="Experimental Media">Experimental Media</option>
+                      <option value="Digital Concept Art">Digital Concept Art</option>
+                      <option value="Ink & Dark Fantasy">Ink &amp; Dark Fantasy</option>
+                      <option value="Graphite & Sketchbooks">Graphite &amp; Sketchbooks</option>
+                      <option value="Anatomy & Foundations">Anatomy &amp; Foundations</option>
                     </select>
                   </div>
                 </div>
@@ -656,7 +655,7 @@ export default function StudioModal({ isOpen, onClose, projects, onProjectAdded,
                           src={p.image} 
                           alt={p.title} 
                           style={{ width: '48px', height: '48px', objectFit: 'cover', borderRadius: 'var(--radius-sm)' }}
-                          onError={(e) => { e.target.src = 'portfolio/hands_sketch.jpg'; }}
+                          onError={(e) => { e.target.src = 'portfolio/chromatic_noir_4_final.jpg'; }}
                         />
                         <div>
                           <h4 style={{ fontSize: '0.95rem', fontWeight: 700 }}>{p.title}</h4>

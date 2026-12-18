@@ -83,6 +83,8 @@ export default function App() {
       <main>
         {/* Editorial Hero */}
         <Hero 
+          projectCount={projects.length}
+          processGifCount={projects.filter(p => p.hasProcessGif || (p.image && p.image.endsWith('.gif'))).length}
           onSelectFeatured={() => {
             const featured = projects.find(p => p.featured) || projects[0];
             setSelectedProject(featured);

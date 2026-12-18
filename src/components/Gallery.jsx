@@ -38,8 +38,8 @@ export default function Gallery({ projects, onSelectProject }) {
             <span className="editorial-tag">Selected Works & Explorations</span>
             <h2 className="section-title">Design Portfolio & Form Inquiries</h2>
             <p className="section-subtitle">
-              A curated selection of observational sketches, physical prototypes, material experiments, 
-              and visual systems illustrating iterative design thinking for B.Des admission.
+              A curated selection of digital concept art, scratch-to-finished process reels, ink &amp; graphite studies, 
+              and observational anatomy documenting visual thinking for B.Des admission.
             </p>
           </div>
 

@@ -210,7 +210,7 @@ export default function ProjectModal({ project, onClose }) {
 
                 <div className="spec-row">
                   <span className="spec-key">Creation Year</span>
-                  <span className="spec-val">{project.year || '2024'}</span>
+                  <span className="spec-val">{project.year || '2026'}</span>
                 </div>
 
                 <div className="spec-row" style={{ marginBottom: 0 }}>
@@ -237,8 +237,8 @@ export default function ProjectModal({ project, onClose }) {
                 <strong style={{ color: 'var(--text-primary)', display: 'block', marginBottom: '0.3rem' }}>
                   🎓 B.Des Evaluator Context:
                 </strong>
-                This project demonstrates foundational aptitude in structural visualization, material honesty, 
-                and conceptual clarity requested by leading design institutions.
+                This study demonstrates iterative visual thinking, structural observation, tonal discipline, 
+                and narrative clarity developed for undergraduate design school admission.
               </div>
             </div>
           </div>

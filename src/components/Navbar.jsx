@@ -12,7 +12,7 @@ export default function Navbar({ theme, onToggleTheme, onOpenStudio, projectCoun
           <div className="brand-monogram">S</div>
           <div className="brand-text">
             <span className="brand-name">Sagarika (Sara)</span>
-            <span className="brand-badge">B.Des Candidate • Design Portfolio</span>
+            <span className="brand-badge">B.Des Candidate • Portfolio &apos;26–&apos;27</span>
           </div>
         </a>
 
